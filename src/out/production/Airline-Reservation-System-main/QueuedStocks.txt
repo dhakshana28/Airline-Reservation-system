@@ -1,0 +1,3 @@
+Name                 Quantity   Price     
+Pen                  350        20.00     
+Pencil               20         12.00     
